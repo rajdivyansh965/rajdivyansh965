@@ -7,10 +7,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![Gmail](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO-LINK/)
+[![Resume](https://img.shields.io/badge/Resume-Download-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://YOUR-RESUME-LINK/)
 
 </div>
 
-<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=100&section=header" />
 
 ## 🧭 About Me
 
@@ -23,40 +24,27 @@ certifications: Oracle AI Foundations · Oracle Generative AI Professional · Go
 looking_for: SDE / ML Internship & Full-Time Roles
 ```
 
+- 🔭 Currently working on applied ML systems with real-world deployment (fraud detection, civic-tech)
+- 🌱 Learning: LLM evaluation pipelines, agentic systems, RAG architectures
+- 🤝 Open to collaborating on open-source ML/full-stack projects
+- ⚡ Fun fact: I document my projects as thoroughly as I build them
+
 <br>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**
-<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nodejs,fastapi,mysql,git,github,vscode,html,css&theme=dark" />
 
-**Machine Learning & Data**
-<br>
+<br><br>
+
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-4B8BBE?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
-
-**Web & Backend**
-<br>
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Tools**
-<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
 </div>
 
@@ -112,10 +100,24 @@ Single-file personal portfolio with a dark navy and gold theme, built for perfor
 <img src="https://github-readme-stats.vercel.app/api?username=rajdivyansh965&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajdivyansh965&theme=tokyonight&hide_border=true" height="165" />
 
-<br>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajdivyansh965&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
+</div>
+
+<br>
+
+## 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=rajdivyansh965&theme=tokyonight&no-frame=true&row=1&column=6" />
+</div>
+
+<br>
+
+## 📈 Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajdivyansh965&theme=tokyo-night&hide_border=true" />
 </div>
 
 <br>
@@ -126,7 +128,7 @@ Single-file personal portfolio with a dark navy and gold theme, built for perfor
 
 *Open to SDE and ML internship / full-time opportunities.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/divyanshraj24)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshraj)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajdivyansh965@gmail.com)
 
 <br>
@@ -134,3 +136,5 @@ Single-file personal portfolio with a dark navy and gold theme, built for perfor
 ![Profile Views](https://komarev.com/ghpvc/?username=rajdivyansh965&color=blueviolet&style=flat-square)
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=80&section=footer" />
